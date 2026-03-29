@@ -1,1 +1,1 @@
-# Snake-web-Game
+# Snake-game-web-App
